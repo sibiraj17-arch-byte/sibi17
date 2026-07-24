@@ -1,0 +1,88 @@
+<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1424"/>
+      <stop offset="100%" stop-color="#0a0f1a"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3fd6b0"/>
+      <stop offset="100%" stop-color="#f2a65a"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#3fd6b022" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="640" height="400" fill="url(#bg)"/>
+  <rect width="640" height="400" fill="url(#grid)"/>
+
+  <!-- terminal chrome -->
+  <rect x="24" y="24" width="592" height="352" rx="14" fill="#121a2b" stroke="#94a8c824" stroke-width="1"/>
+  <rect x="24" y="24" width="592" height="34" rx="14" fill="#0d1424"/>
+  <circle cx="46" cy="41" r="5" fill="#f16565"/>
+  <circle cx="64" cy="41" r="5" fill="#f2a65a"/>
+  <circle cx="82" cy="41" r="5" fill="#3fd6b0"/>
+  <text x="320" y="45" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="#6d7793">sibi@cybersec-toolkit: ~</text>
+
+  <!-- progress ring -->
+  <g transform="translate(150,220)">
+    <circle r="78" fill="none" stroke="#16203660" stroke-width="14"/>
+    <circle r="78" fill="none" stroke="url(#ring)" stroke-width="14" stroke-linecap="round"
+      stroke-dasharray="490" stroke-dashoffset="0" transform="rotate(-90)"/>
+    <text x="0" y="-4" text-anchor="middle" font-family="Sora, sans-serif" font-size="40" font-weight="700" fill="#e9edf5">100</text>
+    <text x="0" y="24" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" letter-spacing="2" fill="#3fd6b0">DAYS</text>
+  </g>
+
+  <!-- shield check badge -->
+  <g transform="translate(150,220)">
+    <g transform="translate(58,58)">
+      <path d="M0 -16 L14 -10 V4 C14 14 7 20 0 22 C-7 20 -14 14 -14 4 V-10 Z" fill="#0a0f1a" stroke="#3fd6b0" stroke-width="2"/>
+      <path d="M-6 1 L-1.5 6.5 L7 -5" fill="none" stroke="#3fd6b0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+
+  <!-- right column: title + toolkit chips -->
+  <g font-family="Sora, sans-serif">
+    <text x="270" y="120" font-size="22" font-weight="700" fill="#e9edf5">100 Days of</text>
+    <text x="270" y="148" font-size="22" font-weight="700" fill="#e9edf5">Cybersecurity</text>
+    <text x="270" y="172" font-family="JetBrains Mono, monospace" font-size="12" fill="#f2a65a">SELF-DRIVEN CHALLENGE · COMPLETED ✓</text>
+  </g>
+
+  <g font-family="JetBrains Mono, monospace" font-size="12" fill="#aab4c8">
+    <!-- toolkit chip rows -->
+    <g transform="translate(270,196)">
+      <rect width="150" height="30" rx="8" fill="#16203660" stroke="#94a8c824"/>
+      <text x="12" y="19">🔒 Password Checker</text>
+    </g>
+    <g transform="translate(430,196)">
+      <rect width="140" height="30" rx="8" fill="#16203660" stroke="#94a8c824"/>
+      <text x="12" y="19">📡 Port Scanner</text>
+    </g>
+    <g transform="translate(270,234)">
+      <rect width="150" height="30" rx="8" fill="#16203660" stroke="#94a8c824"/>
+      <text x="12" y="19">🗂 File Integrity</text>
+    </g>
+    <g transform="translate(430,234)">
+      <rect width="140" height="30" rx="8" fill="#16203660" stroke="#94a8c824"/>
+      <text x="12" y="19">✉ Encrypt / Decrypt</text>
+    </g>
+  </g>
+
+  <g font-family="JetBrains Mono, monospace" font-size="12" fill="#3fd6b0">
+    <text x="270" y="300">$ python toolkit.py --run-all</text>
+    <text x="270" y="320" fill="#6d7793">Building a Cybersecurity Toolkit in Flask — Python · SHA-256 · Cryptography</text>
+  </g>
+
+  <g transform="translate(270,338)">
+    <rect width="86" height="22" rx="11" fill="#3fd6b01a" stroke="#3fd6b055"/>
+    <text x="43" y="15" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" fill="#3fd6b0">PYTHON</text>
+  </g>
+  <g transform="translate(364,338)">
+    <rect width="70" height="22" rx="11" fill="#3fd6b01a" stroke="#3fd6b055"/>
+    <text x="35" y="15" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" fill="#3fd6b0">FLASK</text>
+  </g>
+  <g transform="translate(442,338)">
+    <rect width="110" height="22" rx="11" fill="#f2a65a1a" stroke="#f2a65a55"/>
+    <text x="55" y="15" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" fill="#f2a65a">CRYPTOGRAPHY</text>
+  </g>
+</svg>

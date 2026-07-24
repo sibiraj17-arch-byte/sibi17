@@ -1,0 +1,226 @@
+/* Featured project — Hospital Management System stands alone, full width */
+.project-featured {
+  position: relative;
+  background: linear-gradient(165deg, var(--surface), var(--bg-alt));
+  border: 1px solid var(--surface-border-strong);
+  border-radius: var(--radius-lg);
+  padding: 32px 34px;
+  margin-bottom: 28px;
+  box-shadow: var(--shadow-card);
+}
+
+.project-featured-badge {
+  display: inline-block;
+  font-size: 0.7rem;
+  letter-spacing: 0.06em;
+  color: var(--accent-2);
+  background: var(--accent-2-soft);
+  border: 1px solid rgba(242, 166, 90, 0.35);
+  padding: 4px 10px;
+  border-radius: 999px;
+  margin-bottom: 18px;
+}
+
+.project-featured-top {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 6px;
+}
+
+.project-featured-icon {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+}
+
+.project-featured-top h3 {
+  font-size: 1.35rem;
+}
+
+/* Project grid — the rest of the projects */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--surface);
+  border: 1px solid var(--surface-border);
+  border-radius: var(--radius-md);
+  padding: 22px;
+  transition: var(--transition);
+}
+
+.project-card:hover {
+  border-color: var(--accent);
+  transform: translateY(-3px);
+}
+
+.project-card-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: var(--radius-sm);
+  background: var(--accent-soft);
+  color: var(--accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 14px;
+}
+
+.project-card h4 {
+  font-size: 1rem;
+  margin-bottom: 6px;
+}
+
+.project-card .project-tagline {
+  font-size: 0.82rem;
+  color: var(--accent-2);
+  font-family: var(--font-mono);
+  margin-bottom: 10px;
+}
+
+.project-card p {
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  margin-bottom: 14px;
+  flex: 1;
+}
+
+.project-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.project-repo-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  color: var(--text-secondary);
+  transition: var(--transition);
+}
+
+.project-repo-link:hover {
+  color: var(--accent);
+}
+
+@media (max-width: 980px) {
+  .projects-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 620px) {
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.project-featured-tagline {
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  margin-top: 6px;
+}
+
+.project-featured-desc {
+  color: var(--text-secondary);
+  margin: 16px 0 22px;
+}
+
+.feature-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px 20px;
+  margin-bottom: 28px;
+}
+
+.feature-list li {
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  padding-left: 18px;
+  position: relative;
+}
+
+.feature-list li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+}
+
+/* Role tabs */
+.role-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 18px;
+  flex-wrap: wrap;
+}
+
+.role-tab {
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  padding: 8px 18px;
+  border-radius: 999px;
+  border: 1px solid var(--surface-border-strong);
+  color: var(--text-secondary);
+  transition: var(--transition);
+}
+
+.role-tab.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #06120e;
+  font-weight: 600;
+}
+
+.role-panel {
+  background: var(--bg-alt);
+  border: 1px solid var(--surface-border);
+  border-radius: var(--radius-md);
+  padding: 20px 24px;
+}
+
+.role-panel ul {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px 20px;
+}
+
+.role-panel li {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  padding-left: 18px;
+  position: relative;
+}
+
+.role-panel li::before {
+  content: "→";
+  position: absolute;
+  left: 0;
+  color: var(--accent-2);
+}
+
+@media (max-width: 620px) {
+  .feature-list,
+  .role-panel ul {
+    grid-template-columns: 1fr;
+  }
+  .project-featured {
+    padding: 24px 20px;
+  }
+  .project-featured-top {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+}
